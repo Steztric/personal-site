@@ -1,4 +1,4 @@
-# Personal Site
+# Sterren's Personal Site
 
 A futuristic, holographic personal website built with Next.js and styled for a sci-fi interface.
 
