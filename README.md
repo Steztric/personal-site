@@ -69,3 +69,5 @@ Possible enhancements:
 - add navigation and additional pages (`Projects`, `Contact`)
 - customize personal profile content
 - add AWS container deployment configuration
+
+Adding a comment
